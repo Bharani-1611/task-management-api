@@ -72,7 +72,7 @@ def create_task(task: TaskCreate):
     return row_to_task(row)
 
 
-@app.get("/tasks", response_model=list[Task])
+@app.get("/tasks")
 def get_tasks(completed: bool | None = Query(default=None)):
     with connect_db() as connection:
         if completed is None:
@@ -83,7 +83,7 @@ def get_tasks(completed: bool | None = Query(default=None)):
             rows = connection.execute(
                 "SELECT * FROM tasks WHERE completed = ? ORDER BY id",
                 (completed,)
-            ).fetchall()
+            ).fetchall() 
 
     return [row_to_task(row) for row in rows]
 
