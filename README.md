@@ -1,8 +1,8 @@
-# Task Manager API
+# # Task Manager API
 
 A simple REST API built using Python, FastAPI, and SQLite to manage daily tasks. This project supports creating, viewing, updating, deleting, and searching tasks.
 
-## Features
+### Features
 
 - Create a new task
 - Get all tasks
@@ -15,7 +15,7 @@ A simple REST API built using Python, FastAPI, and SQLite to manage daily tasks.
 - Automatic data validation using Pydantic schemas
 - Store task information in an SQLite database
 
-## Technologies Used
+### Technologies Used
 
 - Python
 - FastAPI
@@ -27,7 +27,7 @@ A simple REST API built using Python, FastAPI, and SQLite to manage daily tasks.
 
 ## Project Structure
 
-```text
+'''text
 task-management-api/
 │
 ├── app/
@@ -41,49 +41,49 @@ task-management-api/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-```
+'''
 
-## Installation and Setup
+### Installation and Setup
 
 ### 1. Clone the repository
 
-```bash
+'''bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-```
+'''
 
 ### 2. Navigate to the project folder
 
-```bash
+'''bash
 cd task-management-api
-```
+'''
 
 ### 3. Create a virtual environment
 
-```bash
+'''bash
 python -m venv .venv
-```
+'''
 
 ### 4. Activate the virtual environment
 
 For Windows PowerShell:
 
-```powershell
+'''powershell
 .venv\Scripts\Activate.ps1
-```
+'''
 
 ### 5. Install dependencies
 
-```bash
+'''bash
 pip install -r requirements.txt
-```
+'''
 
-## Run the Application
+### Run the Application
 
 Start the FastAPI server:
 
-```bash
+,,,bash
 uvicorn app.main:app --reload
-```
+,,,
 
 The application will run at:
 
@@ -97,7 +97,7 @@ Open:
 
 http://127.0.0.1:8000/docs
 
-## API Endpoints
+### API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -175,21 +175,38 @@ API endpoints can be tested using Postman.
 Test the following operations:
 
 1. Create a task.
-2. Retrieve all tasks.
+2. Retrive all tasks.
 3. Retrieve a task by ID.
 4. Update a task using PUT.
 5. Partially update a task using PATCH.
-6. Search for tasks.
+6. search for task.
 7. Delete a task.
 
 ## Future Improvements
 
 - User authentication
 - User-specific tasks
-- Better error handling
+- Better Error Handling
 - Automated testing with Pytest
 - Deployment to a cloud platform
 
 ## Author
 
 Developed as a Python and FastAPI learning project.
+.\.venv\Scripts\Activate.ps1
+uvicorn main:app --reload
+
+user authentication 
+user-specific tasks
+better error handling
+automated testing with pytest
+deployment to a cloud platform 
+
+Create an task 
+Retrieve all the tasks 
+Retrieve a task by their Id
+Update the  tasks by PUT
+Partially updating the task by patch
+Remove all te tasks by task id using Delete 
+
+

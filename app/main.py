@@ -168,3 +168,6 @@ def delete_task(task_id: int):
         raise HTTPException(status_code=404, detail="Task not found")
 
     return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+
